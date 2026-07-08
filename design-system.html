@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Design System — VietFashion Thailand</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body style="background:var(--c-cream)">
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span>VIETFASHION TH</a>
+    <div class="hidden md:flex items-center gap-6">
+      <a href="index.html"         class="nav-link">Home</a>
+      <a href="product.html"       class="nav-link">Product</a>
+      <a href="checkout.html"      class="nav-link">Checkout</a>
+      <a href="design-system.html" class="nav-link active">Design System</a>
+    </div>
+  </div>
+</nav>
+
+<div class="max-w-4xl mx-auto px-4 md:px-8 py-10">
+
+  <!-- Cover -->
+  <div class="card p-8 mb-12">
+    <p class="eyebrow mb-2">งานครั้งที่ 8 — Web Development with AI</p>
+    <h1 class="font-display text-4xl font-bold mb-1" style="color:var(--c-black)">Design System</h1>
+    <p class="font-display text-xl italic mb-4" style="color:var(--c-gray-500)">VietFashion Thailand</p>
+    <div class="flex flex-wrap gap-2">
+      <span class="badge badge-black">White · Cream · Black</span>
+      <span class="badge badge-cream">Mobile First</span>
+      <span class="badge badge-cream">Clean Minimal</span>
+      <span class="badge badge-cream">Responsive</span>
+    </div>
+  </div>
+
+  <!-- 1. Colors -->
+  <section class="mb-12">
+    <p class="eyebrow mb-4">01 — Color Palette</p>
+    <div class="grid grid-cols-3 sm:grid-cols-5 gap-3 mb-6">
+      <div><div class="h-14 rounded-lg border" style="background:#111111"></div><p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">--c-black<br/>#111111</p></div>
+      <div><div class="h-14 rounded-lg border" style="background:#1A1A1A"></div><p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">--c-dark<br/>#1A1A1A</p></div>
+      <div><div class="h-14 rounded-lg border" style="background:#6B7280"></div><p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">--c-gray-500<br/>#6B7280</p></div>
+      <div><div class="h-14 rounded-lg border" style="background:#D1D5DB"></div><p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">--c-gray-300<br/>#D1D5DB</p></div>
+      <div><div class="h-14 rounded-lg border" style="background:#FAF8F5"></div><p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">--c-cream<br/>#FAF8F5</p></div>
+      <div><div class="h-14 rounded-lg border" style="background:#8A5A5A"></div><p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">--c-accent<br/>#8A5A5A</p></div>
+      <div><div class="h-14 rounded-lg border" style="background:#DDA7A5"></div><p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">--c-accent-l<br/>#DDA7A5</p></div>
+      <div><div class="h-14 rounded-lg border" style="background:#FFFFFF"></div><p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">--c-white<br/>#FFFFFF</p></div>
+      <div><div class="h-14 rounded-lg border" style="background:#059669"></div><p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">--c-success<br/>#059669</p></div>
+      <div><div class="h-14 rounded-lg border" style="background:#DC2626"></div><p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">--c-danger<br/>#DC2626</p></div>
+    </div>
+  </section>
+
+  <!-- 2. Typography -->
+  <section class="mb-12">
+    <p class="eyebrow mb-4">02 — Typography</p>
+    <div class="card p-6 space-y-5">
+      <div style="border-bottom:1px solid var(--c-gray-300);padding-bottom:16px">
+        <p class="font-display font-bold" style="font-size:2.5rem;color:var(--c-black);line-height:1.1">VietFashion Thailand</p>
+        <p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">Playfair Display / Bold / 40px / Hero</p>
+      </div>
+      <div style="border-bottom:1px solid var(--c-gray-300);padding-bottom:16px">
+        <p class="font-display font-semibold text-2xl" style="color:var(--c-dark)">แฟชั่นเวียดนาม ส่งตรงถึงไทย</p>
+        <p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">Playfair Display / Semibold / 24px / Heading</p>
+      </div>
+      <div style="border-bottom:1px solid var(--c-gray-300);padding-bottom:16px">
+        <p class="text-base font-medium" style="color:var(--c-dark)">เดรสผ้าลินินสไตล์ฮานอย — ผ้าลินินแท้ 100%</p>
+        <p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">Inter / 500 / 16px / Body</p>
+      </div>
+      <div style="border-bottom:1px solid var(--c-gray-300);padding-bottom:16px">
+        <p class="font-display text-xl font-bold" style="color:var(--c-black)">฿ 1,590</p>
+        <p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">Playfair Display / Bold / 20px / Price</p>
+      </div>
+      <div>
+        <p class="eyebrow">Select Size · Categories · Label</p>
+        <p class="font-mono text-xs mt-1" style="color:var(--c-gray-500)">Inter / 700 / 10px / Uppercase Label</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Buttons -->
+  <section class="mb-12">
+    <p class="eyebrow mb-4">03 — Buttons</p>
+    <div class="card p-6 space-y-4">
+      <div class="flex flex-wrap gap-3">
+        <button class="btn btn-black">Checkout Now</button>
+        <button class="btn btn-white">Continue Shopping</button>
+        <button class="btn btn-accent">Add to Cart</button>
+        <button class="btn btn-ghost">Back</button>
+        <button class="btn btn-outline">View All</button>
+      </div>
+      <div class="flex flex-wrap gap-3 items-center">
+        <button class="btn btn-black btn-sm">Small</button>
+        <button class="btn btn-black">Default</button>
+        <button class="btn btn-black btn-lg">Large</button>
+        <button class="btn btn-black" disabled>Disabled</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Inputs -->
+  <section class="mb-12">
+    <p class="eyebrow mb-4">04 — Form Inputs</p>
+    <div class="card p-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div><label class="input-label">ชื่อ-นามสกุล</label><input class="input-field" type="text" placeholder="อรพิน มีสุข"/></div>
+      <div><label class="input-label">เบอร์โทร</label><input class="input-field" type="text" placeholder="08X-XXX-XXXX"/></div>
+      <div><label class="input-label">Search</label>
+        <div class="relative">
+          <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4" style="color:var(--c-gray-300)" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <input class="input-field pl-9" type="text" placeholder="ค้นหาสินค้า..."/>
+        </div>
+      </div>
+      <div><label class="input-label">Error State</label><input class="input-field error" type="text" value="ข้อมูลไม่ถูกต้อง"/></div>
+    </div>
+  </section>
+
+  <!-- 5. Badges & Status -->
+  <section class="mb-12">
+    <p class="eyebrow mb-4">05 — Badges & Status</p>
+    <div class="card p-6 flex flex-wrap gap-3">
+      <span class="badge badge-black">DRESS</span>
+      <span class="badge badge-black">JACKET</span>
+      <span class="badge badge-cream">ฮานอย</span>
+      <span class="badge badge-accent">VietFashion</span>
+      <span class="badge badge-warn">SALE</span>
+      <span class="status status-ok">● สำเร็จ</span>
+      <span class="status status-pending">● รอชำระเงิน</span>
+      <span class="status status-shipping">● จัดส่งจากเวียดนาม</span>
+      <span class="status status-cancel">● ยกเลิก</span>
+    </div>
+  </section>
+
+  <!-- 6. Product Cards -->
+  <section class="mb-12">
+    <p class="eyebrow mb-4">06 — Product Cards</p>
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+      <a href="product.html" class="product-card">
+        <div class="product-card-ph">K</div>
+        <div class="p-3">
+          <span class="badge badge-cream mb-2">DRESS</span>
+          <p class="text-xs font-semibold leading-snug" style="color:var(--c-dark)">เดรสผ้าลินิน ฮานอย</p>
+          <p class="text-xs mt-0.5" style="color:var(--c-gray-500)">Hanoi Fashion House</p>
+          <p class="font-display font-bold text-sm mt-1" style="color:var(--c-black)">890 ฿</p>
+          <p class="text-xs mt-0.5" style="color:var(--c-gray-500)"><span class="stars">★</span> 4.8 (42)</p>
+        </div>
+      </a>
+      <a href="product.html" class="product-card">
+        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=400&q=80" class="product-card-img" alt="dress" loading="lazy"/>
+        <div class="p-3">
+          <span class="badge badge-cream mb-2">DRESS</span>
+          <p class="text-xs font-semibold leading-snug" style="color:var(--c-dark)">เดรสปักลาย Hội An</p>
+          <p class="text-xs mt-0.5" style="color:var(--c-gray-500)">Hội An Linen</p>
+          <p class="font-display font-bold text-sm mt-1" style="color:var(--c-black)">1,290 ฿</p>
+          <p class="text-xs mt-0.5" style="color:var(--c-gray-500)"><span class="stars">★</span> 5.0 (88)</p>
+        </div>
+      </a>
+      <a href="product.html" class="product-card">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=400&q=80" class="product-card-img" alt="jacket" loading="lazy"/>
+        <div class="p-3">
+          <span class="badge badge-black mb-2">JACKET</span>
+          <p class="text-xs font-semibold leading-snug" style="color:var(--c-dark)">แจ็กเก็ตเดนิมสตรีต</p>
+          <p class="text-xs mt-0.5" style="color:var(--c-gray-500)">Hanoi Street Chic</p>
+          <p class="font-display font-bold text-sm mt-1" style="color:var(--c-black)">1,590 ฿</p>
+          <p class="text-xs mt-0.5" style="color:var(--c-gray-500)"><span class="stars">★</span> 5.0 (56)</p>
+        </div>
+      </a>
+      <a href="product.html" class="product-card">
+        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=400&q=80" class="product-card-img" alt="pants" loading="lazy"/>
+        <div class="p-3">
+          <span class="badge badge-cream mb-2">PANTS</span>
+          <p class="text-xs font-semibold leading-snug" style="color:var(--c-dark)">กางเกงยีนส์ Saigon</p>
+          <p class="text-xs mt-0.5" style="color:var(--c-gray-500)">SaiGon Denim</p>
+          <p class="font-display font-bold text-sm mt-1" style="color:var(--c-black)">890 ฿</p>
+          <p class="text-xs mt-0.5" style="color:var(--c-gray-500)"><span class="stars">★</span> 4.7 (33)</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- 7. Navigation -->
+  <section class="mb-12">
+    <p class="eyebrow mb-4">07 — Navigation Components</p>
+    <div class="card p-6 space-y-5">
+      <!-- Steps -->
+      <div>
+        <p class="text-xs font-semibold mb-3" style="color:var(--c-gray-500)">Progress Steps</p>
+        <div class="steps">
+          <div class="step"><div class="step-dot done">✓</div><p class="step-lbl">ตะกร้า</p></div>
+          <div class="step"><div class="step-dot active">2</div><p class="step-lbl active">ที่อยู่</p></div>
+          <div class="step"><div class="step-dot">3</div><p class="step-lbl">ชำระเงิน</p></div>
+          <div class="step" style="flex:none"><div class="step-dot">4</div><p class="step-lbl">ยืนยัน</p></div>
+        </div>
+      </div>
+      <!-- Tabs -->
+      <div>
+        <p class="text-xs font-semibold mb-3" style="color:var(--c-gray-500)">Category Tabs</p>
+        <div class="flex gap-0 overflow-x-auto" style="border-bottom:1.5px solid var(--c-gray-300)">
+          <button class="px-4 py-2.5 text-xs font-bold tracking-widest uppercase" style="color:var(--c-gray-500);border-bottom:2px solid transparent">Popular</button>
+          <button class="px-4 py-2.5 text-xs font-bold tracking-widest uppercase" style="color:var(--c-black);border-bottom:2px solid var(--c-black);margin-bottom:-1.5px">New</button>
+          <button class="px-4 py-2.5 text-xs font-bold tracking-widest uppercase" style="color:var(--c-gray-500);border-bottom:2px solid transparent">Sale</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Token Reference -->
+  <section class="mb-12">
+    <p class="eyebrow mb-4">08 — Token Reference</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div class="card p-5">
+        <p class="eyebrow mb-3">Border Radius</p>
+        <div class="space-y-1 font-mono text-xs" style="color:var(--c-gray-500)">
+          <div class="flex justify-between"><span>--r-sm</span><span>6px</span></div>
+          <div class="flex justify-between"><span>--r-md</span><span>10px</span></div>
+          <div class="flex justify-between"><span>--r-lg</span><span>14px</span></div>
+          <div class="flex justify-between"><span>--r-xl</span><span>20px</span></div>
+          <div class="flex justify-between"><span>--r-full</span><span>9999px</span></div>
+        </div>
+      </div>
+      <div class="card p-5">
+        <p class="eyebrow mb-3">Shadows</p>
+        <div class="space-y-3">
+          <div class="p-3 rounded-lg text-xs font-mono text-center" style="box-shadow:var(--s-sm);background:white">shadow-sm</div>
+          <div class="p-3 rounded-lg text-xs font-mono text-center" style="box-shadow:var(--s-md);background:white">shadow-md</div>
+          <div class="p-3 rounded-lg text-xs font-mono text-center" style="box-shadow:var(--s-lg);background:white">shadow-lg</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer class="py-8 text-center" style="border-top:1px solid var(--c-gray-300)">
+  <p class="font-mono text-xs" style="color:var(--c-gray-500)">VietFashion Thailand © 2026 — Web Development with AI · มนสิชา เล็กล้วน 67280010</p>
+</footer>
+
+</body>
+</html>

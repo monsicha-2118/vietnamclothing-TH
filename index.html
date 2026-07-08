@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>VietFashion Thailand — หน้าหลัก</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body style="background:var(--c-cream)">
+
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="overlay" onclick="closeSidebar()"></div>
+
+<!-- Sidebar -->
+<aside class="sidebar" id="sidebar">
+  <div class="px-6 mb-4">
+    <div class="flex items-center justify-between mb-5">
+      <span class="font-display font-bold text-white">VietFashion TH</span>
+      <button onclick="closeSidebar()" class="opacity-40 hover:opacity-100 text-white transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="flex items-center gap-3 p-3 rounded-xl" style="background:rgba(255,255,255,.08)">
+      <div class="w-9 h-9 rounded-full flex items-center justify-center font-bold text-sm text-white" style="background:var(--c-accent)">อ</div>
+      <div><p class="text-sm font-semibold text-white">อรพิน มีสุข</p><p class="text-xs opacity-40 text-white">Customer</p></div>
+    </div>
+  </div>
+  <hr style="border-color:rgba(255,255,255,.1);margin:0 24px 8px"/>
+  <a href="index.html" class="sidebar-item active">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>หน้าหลัก
+  </a>
+  <a href="#categories" onclick="closeSidebar()" class="sidebar-item">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>หมวดหมู่
+  </a>
+  <a href="checkout.html" class="sidebar-item">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>ตะกร้าสินค้า
+    <span class="ml-auto text-xs font-bold px-2 py-0.5 rounded-full text-white" style="background:var(--c-accent)" id="sb-count">3</span>
+  </a>
+  <a href="#" class="sidebar-item">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>ประวัติการสั่งซื้อ
+  </a>
+  <a href="#" class="sidebar-item">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>โปรไฟล์
+  </a>
+  <hr style="border-color:rgba(255,255,255,.1);margin:8px 24px"/>
+  <a href="design-system.html" class="sidebar-item">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>Design System
+  </a>
+</aside>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <div class="flex items-center gap-3">
+      <button onclick="openSidebar()" class="nav-icon">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span><span class="hidden sm:block">VIETFASHION TH</span></a>
+    </div>
+    <!-- Search (desktop) -->
+    <div class="hidden md:flex flex-1 max-w-sm relative mx-6">
+      <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4" style="color:var(--c-gray-300)" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+      <input class="input-field pl-9 py-2 text-sm" placeholder="ค้นหาสินค้า ร้านค้า..."/>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="checkout.html" class="nav-icon" style="position:relative">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+        <span class="cart-badge" id="cart-count">3</span>
+      </a>
+      <a href="#" class="nav-icon hidden md:flex" title="โปรไฟล์">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero-bg">
+  <div class="max-w-5xl mx-auto px-4 md:px-8 py-12 md:py-16 grid md:grid-cols-2 gap-8 items-center">
+    <div class="fade-up">
+      <p class="text-xs font-bold tracking-widest uppercase mb-3" style="color:rgba(255,255,255,.45)">🇻🇳 Vietnam → Thailand 🇹🇭</p>
+      <h1 class="font-display font-bold leading-tight mb-4" style="font-size:clamp(2rem,5vw,3rem);color:#fff">
+        แฟชั่นเวียดนาม<br/>ส่งตรงถึงบ้าน
+      </h1>
+      <p class="text-sm leading-relaxed mb-8" style="color:rgba(255,255,255,.6)">
+        รวมร้านค้าชั้นนำกว่า 12 ร้าน จากฮานอย โฮจิมินห์ ฮอยอัน<br/>
+        สินค้ากว่า 15 รายการ จัดส่งถึงไทยใน 5–14 วัน
+      </p>
+      <div class="flex flex-wrap gap-3 mb-8">
+        <a href="#products" class="btn btn-white btn-lg">เลือกซื้อเลย</a>
+        <a href="#how" class="btn btn-lg" style="background:transparent;color:rgba(255,255,255,.7);border-color:rgba(255,255,255,.25)">วิธีสั่งซื้อ</a>
+      </div>
+      <div class="flex gap-8 pt-6" style="border-top:1px solid rgba(255,255,255,.12)">
+        <div><p class="font-display font-bold text-2xl text-white">12</p><p class="text-xs opacity-40 text-white">ร้านค้า</p></div>
+        <div><p class="font-display font-bold text-2xl text-white">15+</p><p class="text-xs opacity-40 text-white">สินค้า</p></div>
+        <div><p class="font-display font-bold text-2xl text-white">4.8★</p><p class="text-xs opacity-40 text-white">คะแนนเฉลี่ย</p></div>
+      </div>
+    </div>
+    <div class="hidden md:grid grid-cols-2 gap-3">
+      <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=300&h=360&q=75" class="rounded-xl object-cover w-full mt-8" style="height:180px" alt="" loading="lazy"/>
+      <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=300&h=360&q=75" class="rounded-xl object-cover w-full" style="height:180px" alt="" loading="lazy"/>
+      <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=300&h=360&q=75" class="rounded-xl object-cover w-full" style="height:180px" alt="" loading="lazy"/>
+      <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=300&h=360&q=75" class="rounded-xl object-cover w-full -mt-8" style="height:180px" alt="" loading="lazy"/>
+    </div>
+  </div>
+</section>
+
+<!-- Promo Strip -->
+<div class="py-2.5 text-center text-xs font-semibold" style="background:var(--c-cream-dark);border-bottom:1px solid var(--c-beige);color:var(--c-gray-700)">
+  🎉 ส่งฟรีเมื่อซื้อครบ ฿1,500 — ใช้โค้ด <span class="font-mono font-bold" style="color:var(--c-black)">VIET2026</span>
+</div>
+
+<!-- Search Mobile -->
+<div class="max-w-5xl mx-auto px-4 md:hidden pt-4">
+  <div class="relative">
+    <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4" style="color:var(--c-gray-300)" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+    <input class="input-field pl-9" placeholder="ค้นหาสินค้า..."/>
+  </div>
+</div>
+
+<!-- Categories -->
+<section id="categories" class="max-w-5xl mx-auto px-4 md:px-8 py-8">
+  <div class="flex items-center justify-between mb-5">
+    <div><p class="eyebrow mb-1">Shop by</p><h2 class="font-display font-bold text-xl" style="color:var(--c-black)">หมวดหมู่สินค้า</h2></div>
+  </div>
+  <div class="grid grid-cols-3 sm:grid-cols-6 gap-3">
+    <div class="cat-card" onclick="filterCat('เดรส')">
+      <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=200&h=200&q=70" alt="เดรส" loading="lazy"/>
+      <div class="cat-card-label">เดรส</div>
+    </div>
+    <div class="cat-card" onclick="filterCat('เสื้อ')">
+      <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=200&h=200&q=70" alt="เสื้อ" loading="lazy"/>
+      <div class="cat-card-label">เสื้อ</div>
+    </div>
+    <div class="cat-card" onclick="filterCat('กางเกง')">
+      <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=200&h=200&q=70" alt="กางเกง" loading="lazy"/>
+      <div class="cat-card-label">กางเกง</div>
+    </div>
+    <div class="cat-card" onclick="filterCat('กระโปรง')">
+      <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=200&h=200&q=70" alt="กระโปรง" loading="lazy"/>
+      <div class="cat-card-label">กระโปรง</div>
+    </div>
+    <div class="cat-card" onclick="filterCat('ชุดเซ็ต')">
+      <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=200&h=200&q=70" alt="ชุดเซ็ต" loading="lazy"/>
+      <div class="cat-card-label">ชุดเซ็ต</div>
+    </div>
+    <div class="cat-card" onclick="filterCat('outerwear')">
+      <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=200&h=200&q=70" alt="Jacket" loading="lazy"/>
+      <div class="cat-card-label">Outerwear</div>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="max-w-5xl mx-auto px-4 md:px-8 pb-8">
+  <!-- Filter bar -->
+  <div class="flex items-center justify-between mb-4 flex-wrap gap-3">
+    <div>
+      <p class="eyebrow mb-1">สินค้า</p>
+      <h2 class="font-display font-bold text-xl" style="color:var(--c-black)">ทั้งหมด <span id="prod-count" class="text-base font-normal" style="color:var(--c-gray-500)">(15)</span></h2>
+    </div>
+    <div class="flex items-center gap-2">
+      <div class="flex gap-1 overflow-x-auto" id="cat-filters">
+        <button onclick="filterCat('')" class="cat-btn btn btn-sm btn-black" data-cat="">ทั้งหมด</button>
+        <button onclick="filterCat('เดรส')" class="cat-btn btn btn-sm btn-outline" data-cat="เดรส">เดรส</button>
+        <button onclick="filterCat('เสื้อ')" class="cat-btn btn btn-sm btn-outline" data-cat="เสื้อ">เสื้อ</button>
+        <button onclick="filterCat('กางเกง')" class="cat-btn btn btn-sm btn-outline" data-cat="กางเกง">กางเกง</button>
+        <button onclick="filterCat('outerwear')" class="cat-btn btn btn-sm btn-outline" data-cat="outerwear">Jacket</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4" id="grid"></div>
+</section>
+
+<!-- How it works -->
+<section id="how" class="max-w-5xl mx-auto px-4 md:px-8 py-10" style="border-top:1px solid var(--c-gray-300)">
+  <div class="text-center mb-8">
+    <p class="eyebrow mb-2">How it works</p>
+    <h2 class="font-display font-bold text-2xl" style="color:var(--c-black)">สั่งซื้อง่าย 4 ขั้นตอน</h2>
+  </div>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+    <div class="text-center">
+      <div class="w-12 h-12 rounded-xl mx-auto mb-3 flex items-center justify-center" style="background:var(--c-black);color:#fff;font-size:1.25rem">🔍</div>
+      <p class="text-sm font-bold mb-1" style="color:var(--c-dark)">1. เลือกสินค้า</p>
+      <p class="text-xs" style="color:var(--c-gray-500)">จากร้านค้าเวียดนามกว่า 12 ร้าน</p>
+    </div>
+    <div class="text-center">
+      <div class="w-12 h-12 rounded-xl mx-auto mb-3 flex items-center justify-center" style="background:var(--c-black);color:#fff;font-size:1.25rem">🛒</div>
+      <p class="text-sm font-bold mb-1" style="color:var(--c-dark)">2. เพิ่มตะกร้า</p>
+      <p class="text-xs" style="color:var(--c-gray-500)">เลือกไซส์ สี ระบุที่อยู่</p>
+    </div>
+    <div class="text-center">
+      <div class="w-12 h-12 rounded-xl mx-auto mb-3 flex items-center justify-center" style="background:var(--c-black);color:#fff;font-size:1.25rem">💳</div>
+      <p class="text-sm font-bold mb-1" style="color:var(--c-dark)">3. ชำระเงิน</p>
+      <p class="text-xs" style="color:var(--c-gray-500)">โอน พร้อมเพย์ บัตรเครดิต</p>
+    </div>
+    <div class="text-center">
+      <div class="w-12 h-12 rounded-xl mx-auto mb-3 flex items-center justify-center" style="background:var(--c-black);color:#fff;font-size:1.25rem">📦</div>
+      <p class="text-sm font-bold mb-1" style="color:var(--c-dark)">4. รับสินค้า</p>
+      <p class="text-xs" style="color:var(--c-gray-500)">จัดส่ง 5–14 วัน ติดตาม Real-time</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-10 px-4 text-center" style="background:var(--c-black);color:#fff">
+  <p class="font-display text-lg font-bold mb-1" style="color:rgba(255,255,255,.8)">VIETFASHION THAILAND</p>
+  <p class="text-xs mb-3" style="color:rgba(255,255,255,.35)">ระบบสั่งซื้อเสื้อผ้าจากเวียดนามมาไทย</p>
+  <div class="flex justify-center gap-6 text-xs mb-3" style="color:rgba(255,255,255,.4)">
+    <a href="index.html" class="hover:text-white transition">Home</a>
+    <a href="product.html" class="hover:text-white transition">Products</a>
+    <a href="checkout.html" class="hover:text-white transition">Checkout</a>
+  </div>
+  <p class="font-mono text-xs" style="color:rgba(255,255,255,.2)">© 2026 — Web Development with AI · มนสิชา เล็กล้วน 67280010</p>
+</footer>
+
+<!-- Bottom Nav -->
+<nav class="bottom-nav md:hidden">
+  <a href="index.html" class="bottom-nav-item active">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+    หน้าแรก
+  </a>
+  <a href="#categories" class="bottom-nav-item">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+    หมวดหมู่
+  </a>
+  <a href="checkout.html" class="bottom-nav-item" style="position:relative">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+    <span style="position:absolute;top:4px;right:8px;background:var(--c-black);color:#fff;width:14px;height:14px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700" id="bn-count">3</span>
+    ตะกร้า
+  </a>
+  <a href="#" class="bottom-nav-item">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+    บัญชี
+  </a>
+</nav>
+
+<div class="toast" id="toast"><span id="toast-msg">—</span></div>
+
+<script>
+const products = [
+  {id:1, name:'เดรสผ้าลินิน ฮานอย',       cat:'เดรส',     price:890,  store:'Hanoi Fashion House',   img:'https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=400&q=75', r:4.8, rv:42},
+  {id:2, name:'เสื้อเบลาส์คอวี ลายดอก',   cat:'เสื้อ',    price:490,  store:'Hanoi Fashion House',   img:'https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=400&q=75', r:4.3, rv:28},
+  {id:3, name:'กางเกงขายาวทรงกล้วยไม้',    cat:'กางเกง',   price:650,  store:'SaiGon Style Co.',      img:'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=400&q=75', r:4.5, rv:19},
+  {id:4, name:'ชุดเซ็ตเสื้อ+กางเกงขาสั้น', cat:'ชุดเซ็ต',  price:990,  store:'SaiGon Style Co.',      img:'https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=400&q=75', r:4.9, rv:65},
+  {id:5, name:'เดรสปักลาย Hội An',        cat:'เดรส',     price:1290, store:'Hội An Linen',           img:'https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=400&q=75', r:5.0, rv:88},
+  {id:6, name:'กระโปรงผ้าไหมเวียดนาม',    cat:'กระโปรง',  price:1490, store:'Hội An Linen',           img:'https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=400&q=75', r:4.4, rv:31},
+  {id:7, name:'เสื้อเชิ้ตโอเวอร์ไซส์',    cat:'เสื้อ',    price:590,  store:'Đà Nẵng Trendy',        img:'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=400&q=75', r:3.8, rv:12},
+  {id:8, name:'เสื้อกล้ามลายลูกไม้',       cat:'เสื้อ',    price:390,  store:'Bắc Ninh Textile',      img:'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=400&q=75', r:4.8, rv:54},
+  {id:9, name:'เดรสวินเทจสไตล์เว้',        cat:'เดรส',     price:1100, store:'Hue Boutique',           img:'https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=400&q=75', r:5.0, rv:22},
+  {id:10,name:'ชุดบีชแวร์เซ็ต 3 ชิ้น',    cat:'ชุดเซ็ต',  price:1350, store:'Nha Trang Beach Wear',  img:'https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=400&q=75', r:4.1, rv:17},
+  {id:11,name:'แจ็กเก็ตเดนิมสตรีต',        cat:'outerwear',price:1590, store:'Hanoi Street Chic',     img:'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=400&q=75', r:5.0, rv:56},
+  {id:12,name:'เสื้อครอปวินเทจปัก',        cat:'เสื้อ',    price:490,  store:'Vietnam Vintage Select', img:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=400&q=75', r:4.5, rv:38},
+  {id:13,name:'เดรสยาวผ้าโลตัส',           cat:'เดรส',     price:2100, store:'Lotus Dress Studio',    img:'https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=400&q=75', r:5.0, rv:47},
+  {id:14,name:'กางเกงยีนส์ Saigon',        cat:'กางเกง',   price:890,  store:'SaiGon Denim Workshop', img:'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=400&q=75', r:4.7, rv:33},
+  {id:15,name:'เสื้อโครเชต์ถักมือ',        cat:'เสื้อ',    price:750,  store:'SaiGon Style Co.',      img:'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=400&q=75', r:4.6, rv:24},
+];
+let currentCat = '';
+function render(list){
+  document.getElementById('prod-count').textContent='('+list.length+')';
+  document.getElementById('grid').innerHTML=list.map(p=>`
+    <a href="product.html" class="product-card" onclick="localStorage.setItem('pid','${p.id}')">
+      <img src="${p.img}" class="product-card-img" alt="${p.name}" loading="lazy"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+      <div class="product-card-ph" style="display:none">${p.name[0]}</div>
+      <div class="p-3">
+        <span class="badge badge-cream mb-1.5">${p.cat.toUpperCase()}</span>
+        <p class="text-xs font-semibold leading-snug" style="color:var(--c-dark)">${p.name}</p>
+        <p class="text-xs mt-0.5" style="color:var(--c-gray-500)">${p.store}</p>
+        <p class="font-display font-bold text-sm mt-1" style="color:var(--c-black)">${p.price.toLocaleString()} ฿</p>
+        <p class="text-xs" style="color:var(--c-gray-500)"><span class="stars">★</span> ${p.r} (${p.rv})</p>
+      </div>
+    </a>`).join('');
+}
+function filterCat(cat){
+  currentCat=cat;
+  document.querySelectorAll('.cat-btn').forEach(b=>{
+    const match=b.dataset.cat===cat;
+    b.className='cat-btn btn btn-sm '+(match?'btn-black':'btn-outline');
+  });
+  render(cat?products.filter(p=>p.cat===cat):products);
+}
+function openSidebar(){document.getElementById('sidebar').classList.add('open');document.getElementById('overlay').classList.add('show');}
+function closeSidebar(){document.getElementById('sidebar').classList.remove('open');document.getElementById('overlay').classList.remove('show');}
+function showToast(m){const t=document.getElementById('toast');document.getElementById('toast-msg').textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2800);}
+render(products);
+</script>
+</body>
+</html>

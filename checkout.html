@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>ชำระเงิน — VietFashion Thailand</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body style="background:var(--c-cream)">
+
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="overlay" onclick="closeSidebar()"></div>
+<aside class="sidebar" id="sidebar">
+  <div class="px-6 mb-4">
+    <div class="flex items-center justify-between mb-5">
+      <span class="font-display font-bold text-white">VietFashion TH</span>
+      <button onclick="closeSidebar()" class="opacity-40 hover:opacity-100 text-white transition"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
+    </div>
+  </div>
+  <a href="index.html" class="sidebar-item"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>หน้าหลัก</a>
+  <a href="product.html" class="sidebar-item"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>ดูสินค้า</a>
+</aside>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <div class="flex items-center gap-3">
+      <button onclick="openSidebar()" class="nav-icon"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <a href="index.html" class="nav-logo"><span class="nav-logo-dot"></span><span class="hidden sm:block">VIETFASHION TH</span></a>
+    </div>
+    <span class="font-mono text-xs hidden sm:block" style="color:var(--c-gray-500)">🔒 SSL Secured</span>
+    <div class="w-8"></div>
+  </div>
+</nav>
+
+<!-- Progress Steps -->
+<div class="max-w-3xl mx-auto px-4 md:px-8 py-5">
+  <div class="steps">
+    <div class="step"><div class="step-dot done">✓</div><p class="step-lbl">ตะกร้า</p></div>
+    <div class="step"><div class="step-dot" id="s2" >2</div><p class="step-lbl" id="l2">ที่อยู่</p></div>
+    <div class="step"><div class="step-dot" id="s3" >3</div><p class="step-lbl" id="l3">ชำระเงิน</p></div>
+    <div class="step" style="flex:none"><div class="step-dot" id="s4">4</div><p class="step-lbl" id="l4">ยืนยัน</p></div>
+  </div>
+</div>
+
+<!-- Main -->
+<main class="max-w-3xl mx-auto px-4 md:px-8 pb-28 md:pb-12">
+  <div class="grid md:grid-cols-5 gap-6">
+
+    <!-- Left: Forms -->
+    <div class="md:col-span-3 space-y-5">
+
+      <!-- Panel 1: Address -->
+      <div id="p1">
+        <div class="card p-6">
+          <p class="eyebrow mb-4">ข้อมูลผู้รับพัสดุ</p>
+          <div class="space-y-4">
+            <div class="grid grid-cols-2 gap-3">
+              <div><label class="input-label">ชื่อ</label><input class="input-field" type="text" value="อรพิน" placeholder="ชื่อ"/></div>
+              <div><label class="input-label">นามสกุล</label><input class="input-field" type="text" value="มีสุข" placeholder="นามสกุล"/></div>
+            </div>
+            <div><label class="input-label">เบอร์โทรศัพท์</label><input class="input-field" type="tel" value="089-876-5301"/></div>
+            <div><label class="input-label">ที่อยู่</label><input class="input-field" type="text" value="123 ถ.รัชดาภิเษก" placeholder="บ้านเลขที่ ถนน ซอย"/></div>
+            <div class="grid grid-cols-2 gap-3">
+              <div><label class="input-label">แขวง/ตำบล</label><input class="input-field" type="text" value="ห้วยขวาง"/></div>
+              <div><label class="input-label">เขต/อำเภอ</label><input class="input-field" type="text" value="ห้วยขวาง"/></div>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="input-label">จังหวัด</label>
+                <select class="input-field"><option selected>กรุงเทพมหานคร</option><option>เชียงใหม่</option><option>ขอนแก่น</option><option>ชลบุรี</option><option>ภูเก็ต</option></select>
+              </div>
+              <div><label class="input-label">รหัสไปรษณีย์</label><input class="input-field" type="text" value="10310"/></div>
+            </div>
+            <div><label class="input-label">หมายเหตุ (ถ้ามี)</label><input class="input-field" type="text" placeholder="เช่น ฝากไว้หน้าบ้าน"/></div>
+            <button onclick="goStep(2)" class="btn btn-black btn-full btn-lg mt-2">ถัดไป — เลือกชำระเงิน →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: Payment (hidden) -->
+      <div id="p2" class="hidden">
+        <div class="card p-6">
+          <p class="eyebrow mb-4">ช่องทางชำระเงิน</p>
+          <div class="grid grid-cols-3 gap-3 mb-5">
+            <button onclick="pickPay(this,'pp')" class="pay-opt active" id="pay-pp">
+              <span class="text-xl">🏦</span><span>PromptPay</span><span class="text-xs" style="color:inherit;opacity:.6">QR Code</span>
+            </button>
+            <button onclick="pickPay(this,'tr')" class="pay-opt" id="pay-tr">
+              <span class="text-xl">💳</span><span>โอนเงิน</span><span class="text-xs" style="color:inherit;opacity:.6">ธนาคาร</span>
+            </button>
+            <button onclick="pickPay(this,'cc')" class="pay-opt" id="pay-cc">
+              <span class="text-xl">🃏</span><span>บัตรเครดิต</span><span class="text-xs" style="color:inherit;opacity:.6">Visa / MC</span>
+            </button>
+          </div>
+
+          <!-- PromptPay -->
+          <div id="pp-panel" class="p-4 rounded-xl text-center" style="background:var(--c-cream-dark);border:1px solid var(--c-beige)">
+            <p class="eyebrow mb-3">สแกนเพื่อชำระเงิน</p>
+            <div class="w-36 h-36 mx-auto mb-3 rounded-xl bg-white relative flex items-center justify-center" style="border:2px solid var(--c-gray-300)">
+              <div style="position:absolute;top:6px;left:6px;width:14px;height:14px;border:3px solid var(--c-black);border-right:none;border-bottom:none"></div>
+              <div style="position:absolute;top:6px;right:6px;width:14px;height:14px;border:3px solid var(--c-black);border-left:none;border-bottom:none"></div>
+              <div style="position:absolute;bottom:6px;left:6px;width:14px;height:14px;border:3px solid var(--c-black);border-right:none;border-top:none"></div>
+              <div style="position:absolute;bottom:6px;right:6px;width:14px;height:14px;border:3px solid var(--c-black);border-left:none;border-top:none"></div>
+              <div class="w-3/4 space-y-1.5 px-2">
+                <div class="h-1.5 rounded-full" style="background:var(--c-black)"></div>
+                <div class="h-1.5 rounded-full w-2/3 mx-auto" style="background:var(--c-black)"></div>
+                <div class="h-1.5 rounded-full" style="background:var(--c-black)"></div>
+                <div class="h-1.5 rounded-full w-4/5" style="background:var(--c-black)"></div>
+              </div>
+            </div>
+            <p class="text-xs font-bold" style="color:var(--c-dark)">VietFashion Thailand</p>
+            <p class="font-display font-bold text-lg" style="color:var(--c-black)">3,580 ฿</p>
+            <p class="text-xs mt-1" style="color:var(--c-gray-500)">QR หมดอายุใน <span id="cd" class="font-mono font-bold" style="color:var(--c-black)">09:59</span></p>
+          </div>
+
+          <!-- Transfer -->
+          <div id="tr-panel" class="hidden p-4 rounded-xl" style="background:var(--c-cream-dark);border:1px solid var(--c-beige)">
+            <p class="eyebrow mb-3">ข้อมูลบัญชีธนาคาร</p>
+            <div class="space-y-2 text-sm" style="color:var(--c-gray-700)">
+              <div class="flex justify-between"><span style="color:var(--c-gray-500)">ธนาคาร</span><span class="font-bold">กสิกรไทย</span></div>
+              <div class="flex justify-between"><span style="color:var(--c-gray-500)">ชื่อบัญชี</span><span class="font-bold">VietFashion Thailand</span></div>
+              <div class="flex justify-between"><span style="color:var(--c-gray-500)">เลขบัญชี</span><span class="font-mono font-bold">123-4-56789-0</span></div>
+              <div class="flex justify-between"><span style="color:var(--c-gray-500)">ยอดโอน</span><span class="font-display font-bold" style="color:var(--c-black)">3,580 ฿</span></div>
+            </div>
+          </div>
+
+          <!-- Credit -->
+          <div id="cc-panel" class="hidden p-4 rounded-xl space-y-3" style="background:var(--c-cream-dark);border:1px solid var(--c-beige)">
+            <p class="eyebrow">ข้อมูลบัตรเครดิต</p>
+            <div><label class="input-label">หมายเลขบัตร</label><input class="input-field" placeholder="XXXX XXXX XXXX XXXX"/></div>
+            <div class="grid grid-cols-2 gap-3">
+              <div><label class="input-label">วันหมดอายุ</label><input class="input-field" placeholder="MM/YY"/></div>
+              <div><label class="input-label">CVV</label><input class="input-field" placeholder="XXX"/></div>
+            </div>
+          </div>
+
+          <!-- Slip Upload -->
+          <div class="mt-4">
+            <label class="input-label mb-2">อัปโหลดหลักฐานการชำระ</label>
+            <label class="flex flex-col items-center gap-2 p-5 rounded-xl cursor-pointer transition hover:border-black" style="border:1.5px dashed var(--c-gray-300);background:var(--c-white)">
+              <svg class="w-8 h-8" style="color:var(--c-gray-300)" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+              <p class="text-xs font-semibold" style="color:var(--c-gray-700)">คลิกเพื่ออัปโหลดสลิป</p>
+              <p class="text-xs" style="color:var(--c-gray-500)">JPG, PNG ขนาดไม่เกิน 5MB</p>
+              <input type="file" class="hidden" accept="image/*"/>
+            </label>
+          </div>
+
+          <div class="flex gap-3 mt-5">
+            <button onclick="goStep(1)" class="btn btn-ghost btn-lg flex-1">← ย้อนกลับ</button>
+            <button onclick="goStep(3)" class="btn btn-black btn-lg flex-1">ยืนยันคำสั่งซื้อ ✓</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: Confirmed -->
+      <div id="p3" class="hidden">
+        <div class="card p-8 text-center">
+          <div class="w-16 h-16 rounded-full mx-auto mb-5 flex items-center justify-center" style="background:var(--c-black)">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+          </div>
+          <p class="eyebrow mb-2">คำสั่งซื้อสำเร็จ</p>
+          <h2 class="font-display font-bold text-2xl mb-2" style="color:var(--c-black)">ขอบคุณที่ซื้อกับเรา!</h2>
+          <p class="text-sm mb-6" style="color:var(--c-gray-500)">ระบบได้รับยอดชำระของคุณเรียบร้อยแล้ว<br/>ทีมงานกำลังดำเนินการสั่งสินค้าจากเวียดนาม</p>
+          <div class="card-flat p-4 text-left mb-6 space-y-2">
+            <div class="order-row"><span>เลขที่คำสั่งซื้อ</span><span class="font-mono font-bold" style="color:var(--c-black)">#VF-2026-9815</span></div>
+            <div class="order-row"><span>สถานะ</span><span class="status status-pending">● กำลังดำเนินการ</span></div>
+            <div class="order-row"><span>ช่องทางชำระ</span><span class="font-semibold" style="color:var(--c-black)">PromptPay QR</span></div>
+            <div class="order-row"><span>จัดส่งถึง</span><span>อรพิน มีสุข · กรุงเทพฯ</span></div>
+            <div class="order-row"><span>ระยะเวลา</span><span>5–7 วันทำการ</span></div>
+          </div>
+          <!-- Timeline -->
+          <div class="text-left space-y-3 mb-6">
+            <p class="input-label">ขั้นตอนถัดไป</p>
+            <div class="flex gap-3 items-center">
+              <div class="w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0" style="background:var(--c-black)"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></div>
+              <div><p class="text-xs font-semibold" style="color:var(--c-dark)">ยืนยันการชำระเงิน</p><p class="text-xs" style="color:var(--c-gray-500)">Admin ตรวจสอบสลิปภายใน 1 ชม.</p></div>
+            </div>
+            <div class="flex gap-3 items-center">
+              <div class="w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0" style="background:var(--c-gray-300)"><span class="text-xs font-bold" style="color:var(--c-gray-500)">2</span></div>
+              <div><p class="text-xs font-semibold" style="color:var(--c-dark)">สั่งสินค้าจากเวียดนาม</p><p class="text-xs" style="color:var(--c-gray-500)">จัดส่งจากฮานอย → ไทย</p></div>
+            </div>
+            <div class="flex gap-3 items-center">
+              <div class="w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0" style="background:var(--c-gray-300)"><span class="text-xs font-bold" style="color:var(--c-gray-500)">3</span></div>
+              <div><p class="text-xs font-semibold" style="color:var(--c-dark)">จัดส่งถึงบ้านคุณ</p><p class="text-xs" style="color:var(--c-gray-500)">ภายใน 5–7 วันทำการ</p></div>
+            </div>
+          </div>
+          <a href="index.html" class="btn btn-black btn-full btn-lg">กลับหน้าแรก</a>
+        </div>
+      </div>
+
+    </div><!-- end left -->
+
+    <!-- Right: Summary -->
+    <div class="md:col-span-2">
+      <div class="card p-5 sticky top-20">
+        <p class="eyebrow mb-4">สรุปคำสั่งซื้อ</p>
+
+        <!-- Items -->
+        <div class="space-y-3 mb-4">
+          <div class="flex gap-3">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=100&q=70" class="w-12 rounded-lg object-cover flex-shrink-0" style="height:60px" alt=""/>
+            <div class="flex-1 min-w-0">
+              <p class="text-xs font-semibold" style="color:var(--c-dark)">เดรสยาวผ้าโลตัส</p>
+              <p class="text-xs" style="color:var(--c-gray-500)">M · เทาอ่อน · Lotus Dress Studio</p>
+              <div class="flex justify-between mt-1"><span class="text-xs" style="color:var(--c-gray-500)">×1</span><span class="font-display font-bold text-sm" style="color:var(--c-black)">2,100 ฿</span></div>
+            </div>
+          </div>
+          <hr class="div"/>
+          <div class="flex gap-3">
+            <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=100&q=70" class="w-12 rounded-lg object-cover flex-shrink-0" style="height:60px" alt=""/>
+            <div class="flex-1 min-w-0">
+              <p class="text-xs font-semibold" style="color:var(--c-dark)">เสื้อเบลาส์คอวี ลายดอก</p>
+              <p class="text-xs" style="color:var(--c-gray-500)">S · ลายดอกฟ้า</p>
+              <div class="flex justify-between mt-1"><span class="text-xs" style="color:var(--c-gray-500)">×1</span><span class="font-display font-bold text-sm" style="color:var(--c-black)">490 ฿</span></div>
+            </div>
+          </div>
+          <hr class="div"/>
+          <div class="flex gap-3">
+            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=100&q=70" class="w-12 rounded-lg object-cover flex-shrink-0" style="height:60px" alt=""/>
+            <div class="flex-1 min-w-0">
+              <p class="text-xs font-semibold" style="color:var(--c-dark)">เสื้อกล้ามลายลูกไม้</p>
+              <p class="text-xs" style="color:var(--c-gray-500)">S · ขาว</p>
+              <div class="flex justify-between mt-1"><span class="text-xs" style="color:var(--c-gray-500)">×2</span><span class="font-display font-bold text-sm" style="color:var(--c-black)">780 ฿</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coupon -->
+        <div class="flex gap-2 mb-4">
+          <input class="input-field py-2 text-sm flex-1" placeholder="โค้ดส่วนลด"/>
+          <button class="btn btn-ghost btn-sm">ใช้โค้ด</button>
+        </div>
+
+        <!-- Shipping info -->
+        <div class="p-3 rounded-lg mb-4" style="background:var(--c-cream-dark);border:1px solid var(--c-beige)">
+          <p class="text-xs font-semibold mb-1" style="color:var(--c-dark)">📦 ค่าจัดส่ง (น้ำหนักรวม ~530g)</p>
+          <p class="text-xs" style="color:var(--c-gray-500)">501–1,000g = <span class="font-bold" style="color:var(--c-black)">210 ฿</span></p>
+        </div>
+
+        <!-- Summary rows -->
+        <div class="space-y-1">
+          <div class="order-row"><span>ราคาสินค้ารวม</span><span>3,370 ฿</span></div>
+          <div class="order-row"><span>ค่าจัดส่ง VN→TH</span><span>210 ฿</span></div>
+          <div class="order-row" style="color:var(--c-success)"><span>ส่วนลด</span><span>−0 ฿</span></div>
+        </div>
+        <div class="order-total"><span>ยอดรวม</span><span style="color:var(--c-black)">3,580 ฿</span></div>
+
+        <!-- Trust badges -->
+        <div class="mt-4 space-y-1.5">
+          <div class="flex gap-2 items-center text-xs" style="color:var(--c-gray-500)"><svg class="w-3.5 h-3.5" style="color:var(--c-success)" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>ปลอดภัย · เข้ารหัส SSL</div>
+          <div class="flex gap-2 items-center text-xs" style="color:var(--c-gray-500)"><svg class="w-3.5 h-3.5" style="color:var(--c-success)" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>ติดตามสถานะ Real-time</div>
+          <div class="flex gap-2 items-center text-xs" style="color:var(--c-gray-500)"><svg class="w-3.5 h-3.5" style="color:var(--c-success)" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>รับประกันสินค้าถึงมือ</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- Bottom Nav -->
+<nav class="bottom-nav md:hidden">
+  <a href="index.html" class="bottom-nav-item"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>หน้าแรก</a>
+  <a href="product.html" class="bottom-nav-item"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>สินค้า</a>
+  <a href="checkout.html" class="bottom-nav-item active"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>ตะกร้า</a>
+  <a href="#" class="bottom-nav-item"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>บัญชี</a>
+</nav>
+
+<div class="toast" id="toast"><span id="toast-msg">—</span></div>
+
+<script>
+let step=1, secs=599;
+function goStep(n){
+  step=n;
+  ['p1','p2','p3'].forEach((id,i)=>{ document.getElementById(id).classList.toggle('hidden',i+1!==n); });
+  // Update step dots
+  [2,3,4].forEach(i=>{
+    const dot=document.getElementById('s'+i), lbl=document.getElementById('l'+i);
+    dot.classList.remove('done','active');
+    lbl.classList.remove('active');
+    if(n>i){ dot.classList.add('done'); dot.textContent='✓'; }
+    else if(n===i){ dot.classList.add('active'); dot.textContent=i; lbl.classList.add('active'); }
+    else { dot.textContent=i; }
+  });
+  if(n===2) startCountdown();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function pickPay(b,t){
+  ['pp','tr','cc'].forEach(id=>{
+    document.getElementById('pay-'+id).classList.remove('active');
+    document.getElementById(id+'-panel').classList.add('hidden');
+  });
+  b.classList.add('active');
+  document.getElementById(t+'-panel').classList.remove('hidden');
+}
+function startCountdown(){
+  clearInterval(window._cd);
+  window._cd=setInterval(()=>{
+    if(secs<=0){clearInterval(window._cd);return;}
+    secs--;
+    const m=String(Math.floor(secs/60)).padStart(2,'0'), s=String(secs%60).padStart(2,'0');
+    const el=document.getElementById('cd'); if(el) el.textContent=m+':'+s;
+  },1000);
+}
+function openSidebar(){ document.getElementById('sidebar').classList.add('open'); document.getElementById('overlay').classList.add('show'); }
+function closeSidebar(){ document.getElementById('sidebar').classList.remove('open'); document.getElementById('overlay').classList.remove('show'); }
+function showToast(m){ const t=document.getElementById('toast'); document.getElementById('toast-msg').textContent=m; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2800); }
+// Init
+goStep(1);
+</script>
+</body>
+</html>
